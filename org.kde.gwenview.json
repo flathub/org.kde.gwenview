@@ -125,8 +125,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/jasper-software/jasper/archive/version-4.2.9.tar.gz",
-                    "sha256": "b0e5af6b54c274b9670c7e32ddbf6c802d88c896062d760267695dd0aa7014ff",
+                    "url": "https://github.com/jasper-software/jasper/archive/version-4.3.1.tar.gz",
+                    "sha256": "7024ef478b3fab60895e949205d0461521383279c99a1217ab89cdadfec33d0d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1421,
@@ -272,8 +272,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/gwenview-26.08.3.tar.xz",
-                    "sha256": "14cd907c8290e49450e2e26dd894854eaed3a7d5dc383c744ab7cc4728ea2bee",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/gwenview-26.12.0.tar.xz",
+                    "sha256": "68271461b2ba297bd2b231159fdac8094dcffb6a22f53ece627b456cdc82fd29",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
